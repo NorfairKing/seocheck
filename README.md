@@ -1,5 +1,7 @@
 # SEO check
 
+[![NixCI](https://staging.nix-ci.com/badge/gh:NorfairKing:seocheck)](https://staging.nix-ci.com/gh:NorfairKing:seocheck)
+
 A seo checker for CI.
 
 This is designed to be run on CI to make sure that you do not have bad SEO manners before you deploy
